@@ -22,5 +22,5 @@
 
 **📬 Contáctame**
 
-- LinkedIn: *(agrega aquí el link a tu perfil)*
-- Correo: *(agrega aquí tu correo profesional, opcional)*
+- LinkedIn: *https://www.linkedin.com/in/mateo-lopez-pati%C3%B1o/*
+- Correo: *mateolopezpatino1@gmail.com*
