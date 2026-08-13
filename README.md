@@ -1,16 +1,26 @@
-## Hi there 👋
+### ¡Hola! Soy Mateo López 👋
 
-<!--
-**zzMateozz/zzMateozz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Ingeniería de Sistemas**, enfocado en desarrollo de software.
+💻 Buscando oportunidades como **Junior Software Developer**.
+📊 Con formación complementaria en bases de datos (Oracle Academy: SQL, PL/SQL) y análisis de datos (Power BI).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🚀 Proyectos destacados**
+
+- 🩻 [IA-Radiografia](https://github.com/zzMateozz/IA-Radiografia) — Proyecto de IA aplicado al análisis de imágenes radiológicas.
+- 💈 [BarberXE](https://github.com/zzMateozz/BarberXE) — Sistema de gestión para barbería, desarrollado en JavaScript.
+- 🏧 [cajero_automatico](https://github.com/zzMateozz/cajero_automatico) — Simulador de cajero automático en C++.
+
+---
+
+**🛠️ Tecnologías y herramientas**
+
+`Java` · `JavaScript` · `C++` · `Python` · `SQL` · `PL/SQL` · `Power BI` · `Git`
+
+---
+
+**📬 Contáctame**
+
+- LinkedIn: *(agrega aquí el link a tu perfil)*
+- Correo: *(agrega aquí tu correo profesional, opcional)*
